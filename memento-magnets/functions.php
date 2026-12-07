@@ -799,9 +799,8 @@ function memento_local_business_schema() {
         'email'       => 'orders@mementomagnets.com',
         'areaServed'  => [ 'New Zealand' ],
         'sameAs'      => [
-            'https://www.facebook.com/mementomagnets',
-            'https://www.instagram.com/mementomagnets',
-            'https://www.tiktok.com/@mementomagnets',
+            'https://www.facebook.com/profile.php?id=61586268943632',
+            'https://www.instagram.com/memento.magnets/',
         ],
         'priceRange'  => '$$',
     ];
